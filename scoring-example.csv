@@ -1,0 +1,5 @@
+game,team,pick,game_result,points
+1,Boston,Wins,Win,1
+1,Brooklyn,Losses,Loss,1
+2,Boston,Wins,Loss,0
+2,Brooklyn,Losses,Win,0
